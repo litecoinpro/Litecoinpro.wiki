@@ -1,35 +1,27 @@
-# # Welcome to the Litecoinpro wiki!
-![](https://mega.nz/#!R7JggbhB!vAftypXbUrV7EE7UTxuC9HYXjkqWVG9Q4wKblgKpkeQ)
-## DESCRIPTION
-Algorithm	Scrypt
-Type	PoW/PoS
-Coin name	LitecoinPro
-Coin abbreviation	LTCP
-Address letter	L
-RPC port	28838
-P2P port	28837
-Block reward	25 coins
-Total coin supply	17500000 coins
-Premine percent	40%
+LitecoinPro is a peer-to-peer Internet currency that enables instant, near-zero cost payments to anyone in the world. LitecoinPro is an open source, global payment network that is fully decentralized without any central authorities.
+LitecoinPro is the most profitable scrypt based altcoin in 2018. , 
+It is currently traded on stocks.exchange and the current price is 7.17 US Dollar.
 
-PoS percentage	16% per year
-Last PoW block	block 1000
-Coinbase maturity	6 blocks
-Target spacing	64 seconds
-Target timespan	1 block
-Transaction confirmations	2 blocks
+Airdrop on MAY 1 2018 https://docs.google.com/forms/d/e/1FAIpQLSe9qWB6MnYqDv3WHNKKhvhvmyS8rC9EVoRI1eADt5NtuTPfvA/viewform?usp=sf_link 
 
-Seednode 1- node.walletbuilders.com
+INTRODUCTION VIDEO - https://youtu.be/mApW-TwlHOw
 
-![](https://mega.nz/#!gmhjDKYa!fn7KPo8xQqvt8S_PgVC0ggcj3DeXzBMFFWxJXhetcx0)
+EXCHANGE - https://stocks.exchange/trade/LTCP/BTC
 
-![](https://mega.nz/#!YyY2jAqR!uibJNmvI0b_Jxtg7Y5nf49WxFHuaXZkmKjh6N047umA)
+GITHUB - https://github.com/litecoinpro/Litecoinpro
 
-![](https://mega.nz/#!ZiogHBiL!rDRw0w_Wxaq65mUF7ty6lUxBRT0pAKWIjNOA-PB4LKQ)
-LTCP WINDOWS WALLET - https://mega.nz/#!1uAn3LgB!V2vl5wUE9B_gozKBvkhZZjMiqlE1-KhTZwtbHu3qBG4
+WINDOWS WALLET - https://github.com/litecoinpro/Litecoinpro/raw/master/litecoinpro-qt-windows.zip
 
-LTCP LINUX WALLET - https://mega.nz/#!InhwhJyA!Ulz2HHSZ2P_jfSjoImHtFNNYHEoOM6vsGSAqGH28nqg
+LINUX WALLET - https://github.com/litecoinpro/Litecoinpro/raw/master/litecoinpro-qt-linux.tar.gz
 
-![](https://mega.nz/#!82QxxTxR!nID_csWfsWxrhUwzlYnGT_xP26vOi4JU6RHX0dTiMHM)
-GITHUB- https://github.com/litecoinpro/Litecoinpro
-LOGO- https://mega.nz/#!R7JggbhB!vAftypXbUrV7EE7UTxuC9HYXjkqWVG9Q4wKblgKpkeQ
+Twitter -  https://twitter.com/LitecoinPro
+
+FACEBOOK - https://www.facebook.com/Litecoinpro/
+
+TELEGRAM - https://t.me/joinchat/ILB1Dk0NImo4os_x61QZZQ
+
+WEBSITE - https://litecoinpro.org/
+
+EXPLORER - https://explorer.litecoinpro.org/
+
+CONTACT US - SUPPORT@LITECOINPRO.ORG
